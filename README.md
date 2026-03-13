@@ -1,2 +1,2 @@
-# Data_visualization_Olaniyanmubarak
+# Data_Visualization_Olaniyanmubarak
 Data Visualization
